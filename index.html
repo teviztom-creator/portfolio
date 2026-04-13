@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teviz tom sajith Portfolio</title>
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+/* BACKGROUND */
+body{
+background: linear-gradient(135deg, #030303, #395cb6);
+background-attachment: fixed;
+background-size: cover;
+color: white;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:40px 20px;
+}
+
+/* PROFILE IMAGE */
+.profile-pic{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+margin-top:20px;
+border:4px solid rgba(0,0,0,0.8);
+}
+
+/* NAV */
+nav{
+text-align:center;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 20px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00ff15;
+}
+
+/* SECTION */
+.page{
+display:none;
+padding:60px 20px;
+text-align:center;
+animation:fadeIn 0.6s ease;
+}
+
+.active{
+display:block;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* BUTTON */
+.button{
+display:inline-block;
+padding:10px 20px;
+background:white;
+color:black;
+text-decoration:none;
+border-radius:5px;
+margin:10px;
+transition:0.3s;
+font-weight:bold;
+}
+
+.button:hover{
+background:#15ff00;
+transform:scale(1.1);
+}
+
+/* SKILLS */
+.skills li{
+display:inline-block;
+background:black;
+color:white;
+padding:10px 15px;
+margin:10px;
+border-radius:5px;
+transition:0.3s;
+font-weight:bold;
+}
+
+.skills li:hover{
+transform:scale(1.1);
+background:#ffd700;
+color:black;
+}
+
+/* CARDS */
+.card{
+background:rgba(0,0,0,0.9);
+padding:20px;
+margin:20px auto;
+width:60%;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:15px;
+background:black;
+margin-top:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.card{
+width:90%;
+}
+nav a{
+display:block;
+margin:10px 0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Teviz tom sajith</h1>
+<p>B.Tech Student | VJEC | Aspiring Software Developer</p>
+<img src="teviss.jpeg" alt="Teviz tom sajith profile photo" class="profile-pic">
+</header>
+
+<nav>
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('skills')">Skills</a>
+<a onclick="showPage('projects')">Projects</a>
+<a onclick="showPage('education')">Education</a>
+<a onclick="showPage('contact')">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="page active">
+<h2>About Me</h2>
+<p>
+I am Teviz tom sajith, a B.Tech student at VJEC with a strong passion for programming and web development.
+I enjoy creating responsive, user-friendly websites and continuously improving my technical skills.
+</p>
+
+<br>
+
+<h3>Career Objective</h3>
+<p>
+To become a skilled software engineer and contribute to innovative solutions that solve real-world problems.
+I am a quick learner, a team player, and someone who believes in continuous growth and self-improvement.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="page skills">
+<h2>My Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript (Basic)</li>
+<li>C Programming</li>
+<li>C++</li>
+<li>Python</li>
+<li>Java</li>
+<li>Responsive Design</li>
+<li>Problem Solving</li>
+<li>Editing</li>
+<li>gaming</li>
+</ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="page">
+<h2>My Projects</h2>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Designed and developed a responsive personal portfolio using HTML, CSS, and basic JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>Student Management System</h3>
+<p>Developed a console-based system using C programming to manage student records efficiently.</p>
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="page">
+<h2>Education</h2>
+
+<div class="card">
+<h3>B.Tech (Engineering)</h3>
+<p>VJEC College</p>
+<p>Currently Pursuing</p>
+</div>
+
+<div class="card">
+<h3>Higher Secondary</h3>
+<p>Completed with focus on Science stream</p>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page">
+<h2>Contact Me</h2>
+
+<a href="https://wa.me/7909101834" class="button" target="_blank">WhatsApp</a>
+<a href="https://www.instagram.com/teviztom?igsh=czJnMTdhcGU5cmNu" class="button" target="_blank">Instagram</a>
+
+</section>
+
+<footer>
+<p>© 2026 Teviz tom sajith | All Rights Reserved</p>
+</footer>
+
+<script>
+function showPage(pageId){
+var pages=document.querySelectorAll('.page');
+pages.forEach(function(page){
+page.classList.remove('active');
+});
+document.getElementById(pageId).classList.add('active');
+}
+</script>
+
+</body>
+</html>
